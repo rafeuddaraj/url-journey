@@ -1,0 +1,20 @@
+{
+  "name": "url-journey",
+  "version": "1.0.0",
+  "description": "Follow a URL from the address bar to the first byte: DNS from a root server, TCP, TLS 1.3, HTTP/2 and HTTP/3, each step measured on your own network.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rafe Uddaraj (https://www.rafeuddaraj.me)",
+  "homepage": "https://github.com/rafeuddaraj/url-journey#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/rafeuddaraj/url-journey.git" },
+  "keywords": ["dns", "tcp", "tls", "http2", "http3", "quic", "networking", "web-performance", "navigation-timing"],
+  "engines": { "node": ">=20" },
+  "bin": { "url-journey": "bin/url-journey.js" },
+  "scripts": {
+    "journey": "node bin/url-journey.js",
+    "browser": "node scripts/browser.js"
+  },
+  "dependencies": {
+    "playwright": "1.65.1"
+  }
+}

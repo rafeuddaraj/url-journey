@@ -1,0 +1,50 @@
+url-journey https://www.rafeuddaraj.me/
+
+1. URL
+   scheme https, host www.rafeuddaraj.me, port 443, path /
+
+2. DNS, resolved from a root server with no cache
+   b.root-servers.net             .                    57.8 ms    referral to me. (5 name servers)
+   a0.nic.me.                     me.                  54.7 ms    referral to rafeuddaraj.me. (2 name servers)
+                                                       +145.0 ms  looked up jaziel.ns.cloudflare.com. first (no glue record)
+   jaziel.ns.cloudflare.com.      rafeuddaraj.me.      53.8 ms    answer
+   A      172.67.149.160, 104.21.95.236   TTL 300 s
+   HTTPS  alpn h3,h2
+          ipv4hint 104.21.95.236 172.67.149.160
+          ech 71 bytes of ECH configuration
+          ipv6hint 2606:4700:3034::6815:5fec 2606:4700:3034::ac43:95a0
+   For comparison, your system resolver answered in 10.7 ms (it can use its cache).
+
+3. TCP to 172.67.149.160:443
+   handshake 8.6 ms. Three more handshakes took 9.8, 10.3, 10.6 ms, so one round trip is about 10.3 ms.
+
+4. TLS
+   TLSv1.3, TLS_AES_256_GCM_SHA384, ALPN h2, key exchange X25519MLKEM768
+   handshake 42.0 ms, certificate trusted
+   certificate for rafeuddaraj.me, issued by Google Trust Services, WE1
+   valid for 90 days (88 left), covers 3 name(s)
+   chain: rafeuddaraj.me -> WE1 -> GTS Root R4 -> GlobalSign Root CA
+
+5. HTTP/2 GET /
+   status 200, first byte after 36.9 ms, 164678 bytes downloaded in 45.1 ms
+   server                     cloudflare
+   cf-ray                     a6216c46ceafbd2c-DAC
+   cf-cache-status            HIT
+   alt-svc                    h3=":443"; ma=86400
+   strict-transport-security  max-age=63072000; includeSubDomains; preload
+   cache-control              no-cache
+   content-type               text/html
+
+6. HTTP/3 over QUIC (through curl)
+   connection and TLS together 15.2 ms, first byte after 64.9 ms, total 87.9 ms (HTTP/3)
+
+7. Timeline of this fresh connection
+   DNS from the root            ############################             312.9 ms
+   TCP handshake                                            #            8.6 ms
+   TLS handshake                                             ####        42.0 ms
+   Waiting for the first byte                                    ###     36.9 ms
+   Download                                                         #### 45.1 ms
+   Total                                                                 445.5 ms
+
+Waterfall written to docs/waterfall.svg
+Result written to docs/result.json

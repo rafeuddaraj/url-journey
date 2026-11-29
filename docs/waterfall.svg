@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Waterfall of one measured request to https://www.rafeuddaraj.me/">
+<rect width="900" height="360" fill="#0F0F0F"/>
+<text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold" fill="#FFC83B">https://www.rafeuddaraj.me/: one fresh request, measured</text>
+<text x="216" y="96" text-anchor="end" font-size="15" fill="#FFFFFF">DNS from the root</text>
+<rect x="230.0" y="78" width="393.3" height="26" rx="4" fill="#888888"/>
+<text x="631.3" y="96" font-size="14" fill="#BBBBBB">312.9 ms</text>
+<text x="216" y="142" text-anchor="end" font-size="15" fill="#FFFFFF">TCP handshake</text>
+<rect x="623.3" y="124" width="10.8" height="26" rx="4" fill="#FFFFFF"/>
+<text x="642.2" y="142" font-size="14" fill="#BBBBBB">8.6 ms</text>
+<text x="216" y="188" text-anchor="end" font-size="15" fill="#FFFFFF">TLS handshake</text>
+<rect x="634.2" y="170" width="52.9" height="26" rx="4" fill="#FFC83B"/>
+<text x="695.0" y="188" font-size="14" fill="#BBBBBB">42.0 ms</text>
+<text x="216" y="234" text-anchor="end" font-size="15" fill="#FFFFFF">Waiting for the first byte</text>
+<rect x="687.0" y="216" width="46.3" height="26" rx="4" fill="#4FC3F7"/>
+<text x="741.4" y="234" font-size="14" fill="#BBBBBB">36.9 ms</text>
+<text x="216" y="280" text-anchor="end" font-size="15" fill="#FFFFFF">Download</text>
+<rect x="733.4" y="262" width="56.6" height="26" rx="4" fill="#9CCC65"/>
+<text x="798.0" y="280" font-size="14" fill="#BBBBBB">45.1 ms</text>
+<text x="450" y="338" text-anchor="middle" font-size="14" fill="#888888">Total 445.5 ms. DNS here starts from a root server with no cache; a browser usually gets it from a resolver cache.</text>
+</svg>

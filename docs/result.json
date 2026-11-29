@@ -1,0 +1,153 @@
+{
+  "url": "https://www.rafeuddaraj.me/",
+  "measuredAt": "2026-11-29T11:55:21.355Z",
+  "dns": {
+    "iterativeMs": 312.899542,
+    "systemMs": 10.727333000000044,
+    "hops": [
+      {
+        "server": "b.root-servers.net",
+        "ip": "170.247.170.2",
+        "zone": ".",
+        "ms": 57.759125,
+        "bytes": 345,
+        "result": "referral to me. (5 name servers)",
+        "referral": [
+          "a0.nic.me.",
+          "a2.nic.me.",
+          "b0.nic.me.",
+          "b2.nic.me.",
+          "c0.nic.me."
+        ]
+      },
+      {
+        "server": "a0.nic.me.",
+        "ip": "199.253.59.1",
+        "zone": "me.",
+        "ms": 54.657249999999976,
+        "bytes": 98,
+        "result": "referral to rafeuddaraj.me. (2 name servers)",
+        "referral": [
+          "jaziel.ns.cloudflare.com.",
+          "alexandra.ns.cloudflare.com."
+        ],
+        "sideLookup": {
+          "name": "jaziel.ns.cloudflare.com.",
+          "ms": 145.02295800000002,
+          "hops": 3
+        }
+      },
+      {
+        "server": "jaziel.ns.cloudflare.com.",
+        "ip": "162.159.44.55",
+        "zone": "rafeuddaraj.me.",
+        "ms": 53.834374999999966,
+        "bytes": 68,
+        "result": "answer"
+      }
+    ],
+    "addresses": [
+      "172.67.149.160",
+      "104.21.95.236"
+    ],
+    "ttl": 300,
+    "httpsRecord": {
+      "priority": 1,
+      "target": ".",
+      "params": {
+        "alpn": [
+          "h3",
+          "h2"
+        ],
+        "ipv4hint": [
+          "104.21.95.236",
+          "172.67.149.160"
+        ],
+        "ech": "71 bytes of ECH configuration",
+        "ipv6hint": [
+          "2606:4700:3034::6815:5fec",
+          "2606:4700:3034::ac43:95a0"
+        ]
+      }
+    }
+  },
+  "tcp": {
+    "ms": 8.625625000000014,
+    "rttSamples": [
+      9.77479199999999,
+      10.273791999999958,
+      10.616125000000011
+    ],
+    "rtt": 10.273791999999958
+  },
+  "tls": {
+    "ms": 42.04570799999999,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "alpn": "h2",
+    "group": "X25519MLKEM768",
+    "certificate": {
+      "subject": "rafeuddaraj.me",
+      "issuer": "Google Trust Services, WE1",
+      "validFrom": "Nov 27 11:33:07 2026 GMT",
+      "validTo": "Feb 25 12:31:59 2027 GMT",
+      "lifetimeDays": 90,
+      "daysLeft": 88,
+      "names": 3,
+      "chain": [
+        "rafeuddaraj.me",
+        "WE1",
+        "GTS Root R4",
+        "GlobalSign Root CA"
+      ]
+    }
+  },
+  "http2": {
+    "status": 200,
+    "ttfb": 36.85850000000005,
+    "download": 45.05899999999997,
+    "bytes": 164678,
+    "headers": {
+      "server": "cloudflare",
+      "cf-ray": "a6216c46ceafbd2c-DAC",
+      "cf-cache-status": "HIT",
+      "alt-svc": "h3=\":443\"; ma=86400",
+      "strict-transport-security": "max-age=63072000; includeSubDomains; preload",
+      "cache-control": "no-cache",
+      "content-type": "text/html"
+    }
+  },
+  "http3": {
+    "available": true,
+    "curl": "/opt/homebrew/opt/curl/bin/curl",
+    "dns": 0.002618,
+    "connect": 0.016729,
+    "tls": 0.017787,
+    "ttfb": 0.064941,
+    "total": 0.087934,
+    "http": "3",
+    "bytes": 164311
+  },
+  "timeline": [
+    {
+      "name": "DNS from the root",
+      "ms": 312.899542
+    },
+    {
+      "name": "TCP handshake",
+      "ms": 8.625625000000014
+    },
+    {
+      "name": "TLS handshake",
+      "ms": 42.04570799999999
+    },
+    {
+      "name": "Waiting for the first byte",
+      "ms": 36.85850000000005
+    },
+    {
+      "name": "Download",
+      "ms": 45.05899999999997
+    }
+  ]
+}

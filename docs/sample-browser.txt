@@ -1,0 +1,19 @@
+Chromium navigation to https://www.rafeuddaraj.me/ over h3
+
+Network (from navigation start)
+  redirects            0 (0.0 ms)
+  DNS lookup           5.1 ms
+  TCP connect          0.2 ms
+  TLS handshake        20.1 ms
+  request to response  36.5 ms
+  time to first byte   62.9 ms
+  HTML download        2.2 ms
+
+Rendering (from navigation start)
+  DOM interactive      82.8 ms
+  first contentful paint 192.0 ms
+  DOMContentLoaded     164.7 ms
+  largest contentful paint 192.0 ms (img)
+  load event           165.4 ms
+
+12 more resources, about 107 KB transferred in total
